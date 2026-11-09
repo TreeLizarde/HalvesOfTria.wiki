@@ -1,4 +1,4 @@
-This roadmap serves as initial guidelines and progress tracking for this project, as such, it may change over time. Also, each stage will gain more details as the project progresses, outlining the stage's key features and goals.
+This roadmap serves as initial guidelines and progress tracking for this project, as such, it may change over time.
 
 # Stage Summaries
 <details>
