@@ -3,31 +3,31 @@ This roadmap serves as initial guidelines and progress tracking for this project
 # Stage Summaries
 <details>
 
-| #   | Name                                              | Status            | Date Completed |
-| --- | ------------------------------------------------- | ----------------- | -------------- |
-| 1   | Technical Setup                                   | Not Started       |                |
-| 2   | Primary Player Character (Salt)                   | Not Started       |                |
-| 3   | Secondary Player Character (Sulphur)              | Not Started       |                |
-| 4   | Environment                                       | Not Started       |                |
-| 5   | Capsule Colliders and Procedural Animation Basics | Not Started       |                |
-| 6   | Items and Interactables                           | Not Started       |                |
-| 7   | Health, Death, and Respawning                     | Not Started       |                |
-| 8   | First Creatures                                   | Not Started       |                |
-| 9   | Graphical User Interface                          | Not Started       |                |
-| 10  | Room Connectivity and Editor                      | Not Started       |                |
-| 11  | Simple Environmental Pixel Art                    | Not Started       |                |
-| 12  | Improved Pixel Art Procedural Animation           | Not Started       |                |
-| 13  | Container Item with Inventory System              | Not Started       |                |
-| 14  | Transmutation System                              | Not Started       |                |
-| 15  | Persistent Data Storage and Save Points           | Not Started       |                |
-| 16  | Creature Types                                    | Not Started       |                |
-| 17  | Ecosystem Simulation                              | Not Started       |                |
-| 18  | Day-Night Cycle                                   | Not Started       |                |
-| 19  | NPCs, Dialogue, and Dynamic Relationships         | Not Started       |                |
-| 20  | Regions and The Map                               | Not Started       |                |
-| 21  | Basic Audio                                       | Not Started       |                |
-| 22  | Player Character Abilities                        | Not Started       |                |
-| 23  | First Narrative Spine                             | Not Started       |                |
-| 24  | Polish                                            | Not Started       |                |
-| 25  | Fleshed Out Band                                  | Not Started       |                |
+| #   | Name                                              |
+| --- | ------------------------------------------------- |
+| 1   | Technical Setup                                   |
+| 2   | Primary Player Character (Salt)                   |
+| 3   | Secondary Player Character (Sulphur)              |
+| 4   | Environment                                       |
+| 5   | Capsule Colliders and Procedural Animation Basics |
+| 6   | Items and Interactables                           |
+| 7   | Health, Death, and Respawning                     |
+| 8   | First Creatures                                   |
+| 9   | Graphical User Interface                          |
+| 10  | Room Connectivity and Editor                      |
+| 11  | Simple Environmental Pixel Art                    |
+| 12  | Improved Pixel Art Procedural Animation           |
+| 13  | Container Item with Inventory System              |
+| 14  | Transmutation System                              |
+| 15  | Persistent Data Storage and Save Points           |
+| 16  | Creature Types                                    |
+| 17  | Ecosystem Simulation                              |
+| 18  | Day-Night Cycle                                   |
+| 19  | NPCs, Dialogue, and Dynamic Relationships         |
+| 20  | Regions and The Map                               |
+| 21  | Basic Audio                                       |
+| 22  | Player Character Abilities                        |
+| 23  | First Narrative Spine                             |
+| 24  | Polish                                            |
+| 25  | Fleshed Out Band                                  |
 </details>
